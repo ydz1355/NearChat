@@ -1,0 +1,15 @@
+<resources>
+    <color name="icon_tint">#2B6B5C</color>
+    <color name="md3_primary">#2B6B5C</color>
+    <color name="md3_on_primary">#FFFFFF</color>
+    <color name="md3_surface">#F6F8F6</color>
+    <color name="md3_surface_low">#EEF2EF</color>
+    <color name="md3_surface_high">#E7ECE9</color>
+    <color name="md3_surface_highest">#DEE5E1</color>
+    <color name="md3_on_surface">#191D1B</color>
+    <color name="md3_on_surface_variant">#424943</color>
+    <color name="md3_outline">#727973</color>
+    <color name="md3_outline_variant">#C2C9C3</color>
+    <color name="md3_error">#BA1A1A</color>
+    <color name="md3_ripple">#332B6B5C</color>
+</resources>

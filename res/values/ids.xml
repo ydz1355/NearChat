@@ -1,0 +1,10 @@
+<resources>
+    <item name="palette_text_role" type="id"/>
+    <item name="palette_background_role" type="id"/>
+    <item name="palette_background_radius" type="id"/>
+    <item name="palette_ripple" type="id"/>
+    <item name="palette_icon_role" type="id"/>
+    <item name="palette_chip_color" type="id"/>
+    <item name="palette_status_dot" type="id"/>
+    <item name="wallpaper_view" type="id"/>
+</resources>
